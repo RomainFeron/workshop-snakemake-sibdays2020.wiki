@@ -4,7 +4,4 @@ In this wiki, you will find all the information presented during the workshop, s
 
 All information in the current version of this wiki is based on the [official documentation](https://snakemake.readthedocs.io/en/v5.7.4/) for Snakemake version `5.7.4`. 
 
-Direct links to exercises sessions:
-
-* [Series 1](Exercises-series-1)
-* [Series 2](Exercises-series-2)
+Direct links to exercises: [here](Exercises)
